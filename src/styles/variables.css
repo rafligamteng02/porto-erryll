@@ -1,0 +1,46 @@
+:root {
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Core palette — electric blue & white (blue dominant) */
+  --paper: #0a2a8f;
+  --paper-2: #08236f;
+  --ink: #f2f6ff;
+  --ink-soft: #c2d0f7;
+  --ink-faint: #93a8e6;
+  --surface: #10349b;
+  --line: #2b4da8;
+  --line-strong: #4a6fd0;
+  --navy: #05164a;
+  --white: #ffffff;
+
+  /* Accent — bright blue on deep blue */
+  --accent: #7fb0ff;
+  --accent-deep: #5b93ff;
+  --accent-tint: #1a3ea8;
+  --accent-ink: #04164d;
+  --accent-soft: #b3ccff;
+
+  /* Radius — sharp & editorial */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --nav-height: 68px;
+  --section-pad: clamp(4rem, 9vw, 7.5rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 0 rgba(2, 10, 40, 0.18),
+    0 18px 30px -26px rgba(2, 10, 40, 0.7);
+  --shadow-md: 0 24px 50px -30px rgba(2, 10, 40, 0.8);
+}

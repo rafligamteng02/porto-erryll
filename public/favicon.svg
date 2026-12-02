@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0a2a8f" />
+  <rect x="44" y="8" width="12" height="12" fill="#7fb0ff" />
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial, 'Helvetica Neue', sans-serif" font-weight="700"
+        font-size="38" fill="#ffffff">C</text>
+</svg>

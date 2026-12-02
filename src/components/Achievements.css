@@ -1,0 +1,84 @@
+.ach {
+  border-top: 1px solid var(--line-strong);
+}
+
+.ach__row {
+  display: grid;
+  grid-template-columns: 80px 1fr auto 24px;
+  align-items: center;
+  gap: clamp(0.8rem, 3vw, 2rem);
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ach__year {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  transition: color 0.3s var(--ease);
+}
+
+.ach__title {
+  font-size: clamp(1rem, 2vw, 1.18rem);
+  letter-spacing: -0.015em;
+  transition: color 0.3s var(--ease);
+}
+
+.ach__issuer {
+  margin-top: 0.1rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.ach__tag.is-award {
+  border-color: var(--accent);
+  color: var(--accent-soft);
+  background: var(--accent-tint);
+}
+
+.ach__arrow {
+  display: inline-flex;
+  color: var(--ink-faint);
+  transition: transform 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.ach__row:hover .ach__title {
+  color: var(--accent);
+}
+
+.ach__row:hover .ach__year {
+  color: var(--accent);
+}
+
+.ach__row:hover .ach__arrow {
+  transform: translate(2px, -2px);
+  color: var(--accent);
+}
+
+@media (max-width: 620px) {
+  .ach__row {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'year tag'
+      'body body'
+      'arrow arrow';
+    gap: 0.35rem 0.8rem;
+  }
+
+  .ach__year {
+    grid-area: year;
+  }
+
+  .ach__body {
+    grid-area: body;
+  }
+
+  .ach__tag {
+    grid-area: tag;
+    justify-self: end;
+  }
+
+  .ach__arrow {
+    display: none;
+  }
+}

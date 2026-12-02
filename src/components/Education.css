@@ -1,0 +1,83 @@
+.edu {
+  border-top: 1px solid var(--line-strong);
+}
+
+.edu__row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 190px 1fr;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  padding: 1.7rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.edu__row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 0;
+  background: var(--accent);
+  transition: height 0.4s var(--ease);
+}
+
+.edu__row:hover::before {
+  height: 100%;
+}
+
+.edu__index {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.7;
+  color: var(--ink-faint);
+}
+
+.edu__period {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.edu__degree {
+  font-size: clamp(1.2rem, 2.4vw, 1.45rem);
+  letter-spacing: -0.02em;
+  transition: color 0.3s var(--ease);
+}
+
+.edu__row:hover .edu__degree {
+  color: var(--accent);
+}
+
+.edu__school {
+  margin-top: 0.15rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.edu__desc {
+  margin-top: 0.5rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+@media (max-width: 760px) {
+  .edu__row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1.4rem 0;
+  }
+
+  .edu__index {
+    display: none;
+  }
+
+  .edu__period {
+    color: var(--accent);
+  }
+}
